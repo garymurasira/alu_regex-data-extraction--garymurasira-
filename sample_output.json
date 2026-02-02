@@ -1,0 +1,19 @@
+{
+    "emails": [
+        "s***@mycompany.com",
+        "a***@company.co.uk"
+    ],
+    "urls": [
+        "https://www.mycompany.com",
+        "https://dashboard.mycompany.com/account/settings?ref=email_campaign"
+    ],
+    "hashtags": [
+        "#DigitalMarketing",
+        "#WebDev",
+        "#StartupLife"
+    ],
+    "currency": [
+        "$12,450.00",
+        "$99.99"
+    ]
+}
